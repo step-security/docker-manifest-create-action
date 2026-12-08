@@ -6,7 +6,7 @@
     "useIgnoreFile": true
   },
   "files": {
-    "includes": ["**", "!dist"]
+    "includes": ["**", "!dist", "!.github", "!.pre-commit-config.yaml"]
   },
   "formatter": {
     "indentStyle": "space",
@@ -20,8 +20,5 @@
       "quoteStyle": "single",
       "semicolons": "asNeeded"
     }
-  },
-  "files": {
-    "includes": ["**", "!.github/workflows"]
   }
 }
