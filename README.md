@@ -109,6 +109,7 @@ graph TB
 ```
 
 For details, see the following workflow:
+
 - [`.github/workflows/reusable--docker-build.yaml`](.github/workflows/reusable--docker-build.yaml)
 
 ### Native build on the self-hosted runners

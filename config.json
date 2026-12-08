@@ -5,8 +5,8 @@
   "action_type": "node",
   "upstream": {
     "repository": "int128/docker-manifest-create-action",
-    "synced_tag": "v2.30.0",
-    "synced_commit": "d6ac360314337bbfb870747d9616b83118acb330",
+    "synced_tag": "v2.31.0",
+    "synced_commit": "3017ee3111145ac278bd27bf53b934f73def55af",
     "archived": false
   },
   "build": {
